@@ -1,0 +1,7 @@
+node_modules
+.git
+.cache
+logs
+.env
+.env.local
+.DS_Store
